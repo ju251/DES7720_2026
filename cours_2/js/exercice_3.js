@@ -3,6 +3,8 @@
 let ellipsePosX;
 let ellipsePosY; 
 
+let distanceMouseEllipse;
+let vitesse;
 
 // roule 1 fois au début du script         
 function setup() {
@@ -18,18 +20,24 @@ function setup() {
 function draw() {
     background(99, 191, 8);
 
+    distsanceMouseEllipse = dist(mouseX, mouseY, ellipsePosX, ellipsePosY);
+
+    //console.log(distsanceMouseEllipse);
+
+    vitesse = map(distsanceMouseEllipse, 0, width, 5, 0.001);
+
     if (mouseX > ellipsePosX) {
-        ellipsePosX = ellipsePosX -1;
+        ellipsePosX = ellipsePosX - vitesse;
     }
     else if (mouseX < ellipsePosX) {
-        ellipsePosX = ellipsePosX +1;
+        ellipsePosX = ellipsePosX + vitesse;
     }
 
      if (mouseY > ellipsePosY) {
-        ellipsePosY = ellipsePosY -1;
+        ellipsePosY = ellipsePosY - vitesse;
     }
     else if (mouseY < ellipsePosY) {
-        ellipsePosY = ellipsePosY +1;
+        ellipsePosY = ellipsePosY + vitesse;
     }
 
 

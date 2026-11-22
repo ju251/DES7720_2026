@@ -26,6 +26,9 @@ function draw() {
 
     vitesse = map(distsanceMouseEllipse, 0, width, 5, 0.001);
 
+    ellipsePosX = constrain(ellipsePosX, 100, width - 100);
+    ellipsePosY = constrain(ellipsePosY, 100, height - 100);
+
     if (mouseX > ellipsePosX) {
         ellipsePosX = ellipsePosX - vitesse;
     }
@@ -40,11 +43,24 @@ function draw() {
         ellipsePosY = ellipsePosY + vitesse;
     }
 
+    if (mouseIsPressed) {
+        ellipsePosX = lerp(ellipsePosX, mouseX, 0.2);
+        ellipsePosY = lerp(ellipsePosY, mouseY, 0.2);
 
+        push();
+        fill(255, 0, 0);
+        rect(0,0, width, height);
+        pop();
+    }
 
+    noStroke();
     //ellipsePosX = ellipsePosX +1;
     //ellipsePosY = ellipsePosY +1;
     ellipse(ellipsePosX, ellipsePosY, 200);
 
+}
+
+function mousePressed() {
+    console.log('clik');
 }
 

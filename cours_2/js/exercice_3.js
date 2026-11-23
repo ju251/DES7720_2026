@@ -39,14 +39,14 @@ function setup() {
     osc.amp(0.3); //volume du son
     osc.start();
 
-    background(99, 191, 8);
+    //background(99, 191, 8);
 
 
 }
 
 // Dessiner en boucle.
 function draw() {
-    //background(99, 191, 8);
+    background(99, 191, 8, 25);
 
     distanceMouseEllipse = dist(doigtX, doigtY, ellipsePosX, ellipsePosY);
 
@@ -75,10 +75,10 @@ function draw() {
         ellipsePosX = lerp(ellipsePosX, doigtX, 0.2);
         ellipsePosY = lerp(ellipsePosY, doigtY, 0.2);
 
-        push();
-        fill(255, 0, 0);
-        rect(0,0, width, height);
-        pop();
+        //push();
+        //fill(255, 0, 0);
+        //rect(0,0, width, height);
+       // pop();
     }
 
 

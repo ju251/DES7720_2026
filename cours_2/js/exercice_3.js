@@ -30,11 +30,11 @@ function setup() {
     enveloppe.setADSR(0.05, 1.0, 1.0, 1.0);
 
     osc = new p5.Oscillator('sawtooth');
-    osc.disconect(); //retirer la sortie directe
+    osc.disconnect(); //retirer la sortie directe
     osc.connect(enveloppe); //faire passer le son par l'enveloppe
     reverb.wet(0.5);  //melange : 40% d'effet
 
-    enveloppe.disconect();
+    enveloppe.disconnect();
     enveloppe.connect(reverb); 
     osc.amp(0.3); //volume du son
     osc.start();
@@ -46,11 +46,11 @@ function setup() {
 function draw() {
     background(99, 191, 8);
 
-    distsanceMouseEllipse = dist(doigtX, doigtY, ellipsePosX, ellipsePosY);
+    distanceMouseEllipse = dist(doigtX, doigtY, ellipsePosX, ellipsePosY);
 
     //console.log(distsanceMouseEllipse);
 
-    vitesse = map(distsanceMouseEllipse, 0, width, 5, 0.001);
+    vitesse = map(distanceMouseEllipse, 0, width, 5, 0.001);
 
     //ellipsePosX = constrain(ellipsePosX, 100, width - 100);
     //ellipsePosY = constrain(ellipsePosY, 100, height - 100);
@@ -100,7 +100,7 @@ function mouseReleased() {
 }
 
 function doigtPressed() {
-        frequency = map(distsanceMouseEllipse, 0, width, 820, 60);
+        frequency = map(distanceMouseEllipse, 0, width, 820, 60);
     osc.freq(frequency);
     enveloppe.play();
 

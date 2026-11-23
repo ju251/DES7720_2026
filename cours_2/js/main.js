@@ -63,29 +63,29 @@ function dessinerMain() {
   push();
 
   // Lignes entre les articulations.
-  stroke(0, 255, 0);
-  strokeWeight(2);
+  //stroke(0, 255, 0);
+  //strokeWeight(2);
 
-  for (let connexion of connexions) {
-    let a = points[connexion[0]];
-    let b = points[connexion[1]];
-    line(a.x, a.y, b.x, b.y);
-  }
+  //for (let connexion of connexions) {
+    //let a = points[connexion[0]];
+    //let b = points[connexion[1]];
+    //line(a.x, a.y, b.x, b.y);
+  //}
 
   // Points blancs sur les articulations.
-  noStroke();
-  fill(255);
+  //noStroke();
+  //fill(255);
 
-  for (let point of points) {
-    circle(point.x, point.y, 8);
-  }
+  //for (let point of points) {
+    //circle(point.x, point.y, 8);
+  //}
 
   // Jaune si la pince est fermée, rouge sinon.
   if (pince) {
     fill(255, 255, 0);
   }
   else {
-    fill(255, 0, 0);
+    fill(0, 0, 0);
   }
 
   circle(doigtX, doigtY, 16);

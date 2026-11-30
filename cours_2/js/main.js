@@ -8,6 +8,10 @@ let doigtX = 0;
 let doigtY = 0;
 let mainVisible = false;
 
+let handPose;
+let predictions = [];
+let img;
+
 function demarrerMain() {
   doigtX = width / 2;
   doigtY = height / 2;
@@ -85,7 +89,7 @@ function dessinerMain() {
     fill(255, 255, 0);
   }
   else {
-    fill(0, 0, 0);
+    fill(0, 0, 255);
   }
 
   circle(doigtX, doigtY, 16);

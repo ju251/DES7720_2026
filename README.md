@@ -12,3 +12,47 @@ Par hassard, j'ai changer aussi la grandeur de l'image de base, ce qui a fait qu
 J'ai changer le carré pour une ellispe et pour une couleur plus oranger et par la suite plus rouge, puisque l'image de base que j'ai utilisé me faisait penser a du feu et je voulais créer deux univers parrallèle mais qui se complete
 J'ai finalement ajouter une fonction mouserelease avec un fond en transparence, qui je crois crée une autre facette d'interaction en voyant tes dernières actions, s'éffacer un peu par un peu.
 >>>>>>> 56b24d919d7fe1677f56a688208dc2f33e7f1cdc
+
+# Semaine 2 
+# cours 2
+Lors du cours et de la modification de l'exercice 3, je me suis principalement aligner pour esseyer de créer un outils de dessin, je suis illustratice de base et je trouvais interessant de dessiner avec la main, que chaque mouvement de la main ou même position permettrait de changer la couleur ou de grossir la taille du crayon. Je que j'ai appricier lors des test que j'ai fait c'est l'aspect de découverte, defois la position de la main ne captait pas a 100% ce qui faisait que le dessin recommençait a zero. 
+
+# ideation
+# Lors du cours 2, 
+à chaud, je me suis pitcher plein de piste comme
+- avec les pied
+- filet qui bloque quelque chose
+- la machine émotionnellement présente (selon nos discutions)
+- Quand tu cherche quelque chose de haineux mais tu tombe sur du positif (le contraire des bulle de contenu sur les réseaux sociaux)
+- infini load, avec un iris tracker (après quelque temps des petits commentaire qui «lis dans tes pensés» ex: regardez pas votre wifi, elle fonctionne bien!)
+- sortir de la routine
+- quelque chose qui s'étire avec la présence d'une personne
+- le jeu de la laine lorsque l'on est enfant - faire des formes - connecter des fils
+
+# Durant la semaine
+Cette semaine, je me suis principalement concentrer sur l'idéation de mon projet plutot que d'expérimenter avec le code. Personnellement, le code est pour moi quelque chose qui demande beaucoup d'effort a comprendre et a modifier et donc j'ai de la difficulté a dévlopper des idées et de me projeter dans un projet final quand je modifie quelque paramêtre ici et là dans le code. Bien sur, l'Exercice en classe m'a permis de voir ce qui était posiible et en quoi je sui capable, mais je me suis pris quelque que temps cette semaine pour me poisitionner en ce en quoi je veux travailler pour bien mettre mon temps a expérimenter dans la même voie que mon projet finale.
+
+
+Ce qui me parle plus dans les cinq principes de frictions sont
+- L'engagement du corps : mobilisé les sens et la présence physique
+- L'imprivisibilité : sortir des comportement habituels
+
+Trois grandes idées se sont sortit:
+1. Dessiner avec les pieds:
+En attendant dans le metro (sortir de nos écrans), en se faisant couper les cheveux (inacessibilité des mains)
+Création de foret ou de ville avec le comportement de nos pieds - si tu reste au même endroit, ton arbre devient plus large, haut en bas plus grand, plus petit, petite déviation sur le côté, une branche, grande déviation, un autre arbre, plus que tu te rapproche plus qu'il est gros
+2. Selon la vitesse de marche (Prendre conscience de ses alentours)
+Dessin qui se dessine derrière toi quand tu marche - dessin différent selon ta vitesse de marche?
+à la place que se soit un dessin, un elastique que tu tire (presentation du cours) - si tu marche trop vite ton elastique se brise, selon la hauteur de ta tête
+À la place de l'elastique = canne a peche : marche trop rapidement ta canne a peche se brise/tu perd ton poisson, tu marche trop lent, ton poisson s'enfuit, bonne cadence=poisson!
+Créer le poisson avec la detection de la couleurs des vêtements
+(ça pourrait être sur le plancher ou même le plafond)
+3. Écran sur le plafond
+comme un miroir, réalité alternative (it's us mais pas tout a fait)
+changement de couleurs, choses qui nous suivent, lag
+es ce que c'est nos pied que l'on voit ex; plancher de verre
+Le miroire est normal mais desfois il y a un petit quelque chose qui dérenge
+J'aime bien l'idée de regarder au plafond - geste inverse que de regarder le téléphone - étirement?
+4. Pour débloquer quelque chose?
+catch a fish if you want to get something/places
+pour plus de temps d'écran? - niveau de difficulté qui augmente plus que tu veux ajouté du temps?

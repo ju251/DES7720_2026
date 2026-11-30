@@ -12,6 +12,7 @@ let enveloppe;
 let reverb;
 let frequency;
 
+
 // roule 1 fois au début du script         
 function setup() {
 
@@ -75,10 +76,19 @@ function draw() {
         ellipsePosX = lerp(ellipsePosX, doigtX, 0.2);
         ellipsePosY = lerp(ellipsePosY, doigtY, 0.2);
 
+        //push();
+        //fill(255, 0, 0);
+        //rect(0,0, width, height);
+        //pop();
+    }
+
+    else {
+
         push();
         fill(255, 0, 0);
         rect(0,0, width, height);
         pop();
+
     }
 
 

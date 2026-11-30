@@ -56,3 +56,11 @@ J'aime bien l'idée de regarder au plafond - geste inverse que de regarder le t�
 4. Pour débloquer quelque chose?
 catch a fish if you want to get something/places
 pour plus de temps d'écran? - niveau de difficulté qui augmente plus que tu veux ajouté du temps?
+
+# cours 3
+Lors du cours trois les discutions et les activités m'on fait réalisé que bouger sont corps, en plus en public avec des inconnues, peut devenir inconfortable. 
+Je me suis repencher sur mon idée de limité les temps d'écrans et mon autre idée de faire quelque chose au plafond et celle ou on peut dessiner avec les mains/le corps. et je les ait tous combiner d'une certaine mannière. Je crois que se sont la cohabitation de toutes ces idées dans ma tête pendant quelque jours qui m'a permis de tombé sur cette idée finale, que j'aimerais explorer pour le projet final.
+Bref, le projet; un canvas de dessin par le visage et les bras accrocher au plafond, sur les quais du metro, pour changer notre habitude de toujours attendre le metro en regardant notre téléphone. Regarder au plafond devient l'opposer du mouvement que l'on fait quand on regarde notre téléphone, ce qui permet de nous étirer et dégourdir un peu notre coup et de passé le temps d'Attente.
+Il me reste a définir ce qui ce dessine et avec qu,elle condition, es ce que ce sont des paterne en rendome qui créer des traits aléatoire, la couleurs est determiner pas la position par la couleurs des vêtements, est t-elle random aussi?
+Qu'es ce qui arrive lorsque deux personnes se rencontre (favoriser la rencontre entre individus pour permettre de sortir de notre bulle individuelle sur nos téléphone). le mélange des deux couleurs qu'avait les personnes?, un nouveau motifs? une forme plutot qu'un trait (capture de la rencontre?)
+

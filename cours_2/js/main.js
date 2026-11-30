@@ -1,3 +1,5 @@
+
+let flowerGif;
 let cameraMain;
 let modeleMain;
 let mains = [];
@@ -11,6 +13,10 @@ let mainVisible = false;
 let handPose;
 let predictions = [];
 let img;
+
+function preload() {
+  flowerGif = loadImage('./assets/images/flower.gif');
+}
 
 function demarrerMain() {
   doigtX = width / 2;
@@ -63,6 +69,7 @@ function dessinerMain() {
     pince = false;
     doigtReleased();
   }
+  
 
   push();
 
@@ -86,7 +93,7 @@ function dessinerMain() {
 
   // Jaune si la pince est fermée, rouge sinon.
   if (pince) {
-    fill(255, 255, 0);
+    image(flowerGif, doigtX - 32, doigtY - 32, 64, 64);
   }
   else {
     fill(0, 0, 255);

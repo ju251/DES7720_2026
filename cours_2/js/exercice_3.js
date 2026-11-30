@@ -47,7 +47,7 @@ function setup() {
 
 // Dessiner en boucle.
 function draw() {
-    //background(99, 191, 8, 25);
+    background(99, 191, 8, 25);
 
     distanceMouseEllipse = dist(doigtX, doigtY, ellipsePosX, ellipsePosY);
 

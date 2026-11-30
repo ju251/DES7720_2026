@@ -4,6 +4,8 @@ let cameraMain;
 let modeleMain;
 let mains = [];
 let connexions = [];
+let modeleVisage;
+let visages = [];
 
 let pince = false;
 let doigtX = 0;
@@ -23,21 +25,54 @@ function demarrerMain() {
   doigtY = height / 2;
 
   cameraMain = createCapture(VIDEO, function() {
-    modeleMain = ml5.handPose({
-  maxHands: 1,
-  minDetectionConfidence: 0.8,
-  minTrackingConfidence: 0.8
-}, function()  {
+    // Modèle des mains
+    modeleMain = ml5.handPose({ maxHands: 1 }, function() {
       connexions = modeleMain.getConnections();
-
       modeleMain.detectStart(cameraMain, function(resultats) {
         mains = resultats;
+      });
+    });
+        // Modèle du visage
+    modeleVisage = ml5.faceMesh({ maxFaces: 1 }, function() {
+      modeleVisage.detectStart(cameraMain, function(resultats) {
+        visages = resultats;
       });
     });
   });
 
   cameraMain.size(640, 480);
   cameraMain.hide();
+}
+
+function dessinerVisage() {
+  if (visages.length === 0) return;
+
+  let points = visages[0].keypoints.map(function(point) {
+    return {
+      x: width - point.x * width / cameraMain.width,
+      y: point.y * height / cameraMain.height
+    };
+  });
+
+  push();
+  noStroke();
+
+  // Petits points sur tout le visage
+  fill(255, 150);
+  for (let point of points) {
+    circle(point.x, point.y, 3);
+  }
+
+  // Le bout du nez (point 1)
+  fill(255, 0, 0);
+  circle(points[1].x, points[1].y, 12);
+
+  pop();
+}
+function draw() {
+  // ... ton code existant ...
+  dessinerVisage();
+  dessinerMain();
 }
 
 function dessinerMain() {

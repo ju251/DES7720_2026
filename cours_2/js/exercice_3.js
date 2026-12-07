@@ -6,12 +6,6 @@ let ellipsePosY;
 let distanceMouseEllipse;
 let vitesse;
 
-//son
-let osc;
-let enveloppe;
-let reverb;
-let frequency;
-
 
 // roule 1 fois au début du script         
 function setup() {
@@ -25,20 +19,6 @@ function setup() {
 
     demarrerMain();
 
-    //SETUP SYNTH
-    enveloppe = new p5.Envelope();
-    reverb = new p5.Reverb(5);
-    enveloppe.setADSR(0.05, 1.0, 1.0, 1.0);
-
-    osc = new p5.Oscillator('sawtooth');
-    osc.disconnect(); //retirer la sortie directe
-    osc.connect(enveloppe); //faire passer le son par l'enveloppe
-    reverb.wet(0.5);  //melange : 40% d'effet
-
-    enveloppe.disconnect();
-    enveloppe.connect(reverb); 
-    osc.amp(0.3); //volume du son
-    osc.start();
 
     background(99, 191, 8);
 

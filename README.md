@@ -64,3 +64,9 @@ Bref, le projet; un canvas de dessin par le visage et les bras accrocher au plaf
 Il me reste a définir ce qui ce dessine et avec qu,elle condition, es ce que ce sont des paterne en rendome qui créer des traits aléatoire, la couleurs est determiner pas la position par la couleurs des vêtements, est t-elle random aussi?
 Qu'es ce qui arrive lorsque deux personnes se rencontre (favoriser la rencontre entre individus pour permettre de sortir de notre bulle individuelle sur nos téléphone). le mélange des deux couleurs qu'avait les personnes?, un nouveau motifs? une forme plutot qu'un trait (capture de la rencontre?)
 
+# Durant la semaine
+En créant le visuel pour la mise en contexte de mon projet, je me suis demander qu'elle serait le visuel qui permettrait de dessiner. Deux options semble me venir à l'esprit; reprendre les code visuel de la STM, les lignes bleu, jaune, verte et orange avec peut-être des éléments comme des logos ou des dessin que l'on peut retrouver dans la DA de la STM. L'autre option serait de faire quelque chose de plus artistique, pour inciter les personne à faire une promenade quelquepart d'autre, revasser. Je pourrais, dans le cas de la deuxième idée reprendre les oeuvre d'art que l'on trouve dans chaque station de metro, pour quand même faire un lien, et me les réaproprier.
+
+Cela pourrait aussi répondre à ma question de ce qui arrive lorsque deux personnes se rencontre, Peut-être que chaque personnes se promène avec une couleurs, ou une forme, d'une partit d'une oeuvre et leur rencontre créer l'oeuvre ou donne plus de détail à leurs trait? Un genre de cherche t trouve de l'euvre d'Art au travers des rencontre?
+
+

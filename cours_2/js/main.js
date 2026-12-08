@@ -7,7 +7,7 @@ let visages = [];
 
 
 function preload() {
-  images [0] = loadImage('./assets/images/Forme01.gif');
+  images [0] = loadImage('./assets/images/Forme02.gif');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 

@@ -5,9 +5,15 @@ let camera;
 let modeleVisage;
 let visages = [];
 
+let etape = "debut";
+let pretMilieu = true;
+
+const SEUIL = 60;
+
 
 function preload() {
   images [0] = loadImage('./assets/images/Forme02.gif');
+  images [1] = loadImage('./assets/images/philosophe.jpg');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 
@@ -22,11 +28,12 @@ function setup() {
   modeleVisage.detectStart(camera, function(resultats) {
     visages = resultats;
   });
+
 }
 
 function draw() {
-  
   dessinerVisage();
+
 }
 
 function versCanevas(point) {
@@ -45,6 +52,8 @@ function dessinerVisage() {
     return a.x - b.x;
   });
 
+  if (etape !== "debut") return;
+
   imageMode(CENTER);
   blendMode(MULTIPLY);
   noStroke();
@@ -53,13 +62,54 @@ function dessinerVisage() {
     let n = nez[i];
 
     if (i === 0) {
-      // First face: image only
       image(images[0], n.x, n.y, 80, 80);
     } else if (i === 1) {
-      // Second face: red dot only
       fill(0, 255, 0);
       circle(n.x, n.y, 12);
     }
   }
 }
+
+if (nez.length === 2) {
+  let d = dist(nez[0].x, nez[0].y, nez[1].x, nez[1].y);
+
+  if (d < SEUIL && pretMilieu) {
+    lancerMilieu(nez[0], nez[1]);
+}
+
+if (d >= SEUIL * 1.5) {
+  pretMilieu = true;
+}
+
+}
+
+async function lancerMilieu(a, b) {
+  etape = "milieu";
+  pretMilieu = false;
+
+  let cx = (a.x + b.x) / 2;
+  let cy = (a.y + b.y) / 2;/
+
+  blendMode(BLEND);
+  imageMode(CENTER);
+  image(images[1], cx, cy, 150, 150);
+
+  await attendre(1500);
+  etape = "debut";
+}
+
+function mousePressed() {
+  lancerFin();
+}
+
+async function lancerFin() {
+  etape = "fin";
+
+  blendMode(BLEND);
+  background(0, 0, 255);
+
+  await attendre(500);
+  etape = "debut";
+}
+
 

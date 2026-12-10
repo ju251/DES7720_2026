@@ -12,9 +12,10 @@ const SEUIL = 60;
 
 
 function preload() {
-  images [0] = loadImage('./assets/images/Forme02.gif');
-  images [1] = loadImage('./assets/images/FormeCouleur.png');
+  images [0] = loadImage('./assets/images/GreenSun.png');
+  images [1] = loadImage('./assets/images/Combination.png');
   images [2] = loadImage('./assets/images/Background01.jpg');
+  images [3] = loadImage('./assets/images/BlueWave.png');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 
@@ -58,7 +59,7 @@ function dessinerVisage() {
   if (etape !== "debut") return;
 
   imageMode(CENTER);
-  blendMode(MULTIPLY);
+  //blendMode(BLEND);
   noStroke();
 
   for (let i = 0; i < nez.length; i++) {
@@ -67,9 +68,10 @@ function dessinerVisage() {
     if (i === 0) {
       image(images[0], n.x, n.y, 80, 80);
     } else if (i === 1) {
-      blendMode(BLEND);
-      fill(247, 147, 30);
-      circle(n.x, n.y, 30);
+      image(images[3], n.x, n.y, 80, 80);
+      //blendMode(BLEND);
+      //fill(247, 147, 30);
+      //circle(n.x, n.y, 30);
     }
   }
 
@@ -95,7 +97,7 @@ async function lancerMilieu(a, b) {
   let cx = (a.x + b.x) / 2;
   let cy = (a.y + b.y) / 2;
 
-  blendMode(BLEND);
+  //blendMode(BLEND);
   imageMode(CENTER);
   image(images[1], cx, cy, 150, 150);
 
@@ -110,9 +112,9 @@ function mousePressed() {
 async function lancerFin() {
   etape = "fin";
 
-  blendMode(BLEND);
+  //blendMode(BLEND);
   //background(124, 201, 255);
-  ImageMode(CORNER);
+  imageMode(CORNER);
   image(images[2], 0, 0, width, height);
 
   await attendre(500);

@@ -13,13 +13,13 @@ const SEUIL = 60;
 
 function preload() {
   images [0] = loadImage('./assets/images/Forme02.gif');
-  images [1] = loadImage('./assets/images/philosophe.jpg');
+  images [1] = loadImage('./assets/images/FormeCouleur.png');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 
 function setup() {
   createCanvas(640, 480);
-  background(0,0,255);
+  background(124,201,255);
 
   camera = createCapture(VIDEO);
   camera.size(640, 480);
@@ -64,11 +64,11 @@ function dessinerVisage() {
     if (i === 0) {
       image(images[0], n.x, n.y, 80, 80);
     } else if (i === 1) {
-      fill(0, 255, 0);
-      circle(n.x, n.y, 12);
+      blendMode(BLEND);
+      fill(247, 147, 30);
+      circle(n.x, n.y, 30);
     }
   }
-}
 
 if (nez.length === 2) {
   let d = dist(nez[0].x, nez[0].y, nez[1].x, nez[1].y);
@@ -83,12 +83,14 @@ if (d >= SEUIL * 1.5) {
 
 }
 
+}
+
 async function lancerMilieu(a, b) {
   etape = "milieu";
   pretMilieu = false;
 
   let cx = (a.x + b.x) / 2;
-  let cy = (a.y + b.y) / 2;/
+  let cy = (a.y + b.y) / 2;
 
   blendMode(BLEND);
   imageMode(CENTER);
@@ -106,10 +108,15 @@ async function lancerFin() {
   etape = "fin";
 
   blendMode(BLEND);
-  background(0, 0, 255);
+  background(124, 201, 255);
 
   await attendre(500);
   etape = "debut";
 }
 
+function attendre(ms) {
+  return new Promise(function (resolve) {
+    setTimeout(resolve, ms);
+  });
+}
 

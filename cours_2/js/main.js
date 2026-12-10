@@ -14,12 +14,15 @@ const SEUIL = 60;
 function preload() {
   images [0] = loadImage('./assets/images/Forme02.gif');
   images [1] = loadImage('./assets/images/FormeCouleur.png');
+  images [2] = loadImage('./assets/images/Background01.jpg');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 
 function setup() {
   createCanvas(640, 480);
-  background(124,201,255);
+  //background(124,201,255);
+  imageMode(CORNER);
+  image (images[2], 0, 0, width, height);
 
   camera = createCapture(VIDEO);
   camera.size(640, 480);
@@ -108,7 +111,9 @@ async function lancerFin() {
   etape = "fin";
 
   blendMode(BLEND);
-  background(124, 201, 255);
+  //background(124, 201, 255);
+  ImageMode(CORNER);
+  image(images[2], 0, 0, width, height);
 
   await attendre(500);
   etape = "debut";

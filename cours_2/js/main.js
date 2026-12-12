@@ -12,10 +12,10 @@ const SEUIL = 150;
 
 
 function preload() {
-  images [0] = loadImage('./assets/images/GreenSun.png');
+  images [0] = loadImage('./assets/images/GreenSun.gif');
   images [1] = loadImage('./assets/images/Combination.png');
   images [2] = loadImage('./assets/images/Background01.jpg');
-  images [3] = loadImage('./assets/images/BlueWave.png');
+  images [3] = loadImage('./assets/images/BlueWave.gif');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
 }
 
@@ -23,7 +23,9 @@ function setup() {
   createCanvas(640, 480);
   //background(124,201,255);
   imageMode(CORNER);
-  image (images[2], 0, 0, width, height);
+  tint(255, 128);
+  image (images[2], 0, 0, width, height,);
+  
 
   camera = createCapture(VIDEO);
   camera.size(640, 480);

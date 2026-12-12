@@ -111,6 +111,10 @@ ce qui en est ressortit c'est que mon seuil pour faire activer la deuxième fase
 
 À la suite de ce teste, j'ai donc changer le sueil et j'ai animer mes visuel pour retrouver le dynamisme que j'avais auparavant.
 
+### Context
 
+![Gif context](cours_2/assets/images/Context.gif)
 
+Écran installé sur le plafond sur les quais des metros + detection du visage = dessiner avec la tête et tout le corps
+Attention pour ne pas tomber sur les rails du metro!
 

@@ -10,6 +10,14 @@ let pretMilieu = true;
 
 const SEUIL = 200;
 
+//detection téléphone
+let detecteur;
+let telephones = [];
+let label = "Loading...";
+let phoneDetected = false;
+
+
+
 
 function preload() {
   images [0] = loadImage('./assets/images/GreenSun.gif');
@@ -17,6 +25,12 @@ function preload() {
   images [2] = loadImage('./assets/images/Background01.jpg');
   images [3] = loadImage('./assets/images/BlueWave.gif');
   modeleVisage = ml5.faceMesh({ maxFaces: 2 });
+
+  //detection télephone
+  cocoSsd.load().then(function(modele) {
+    detecteur = modele;
+    detecterTelephones();
+  });
 }
 
 function setup() {
@@ -25,11 +39,13 @@ function setup() {
   imageMode(CORNER);
   tint(255, 128);
   image (images[2], 0, 0, width, height,);
-  
 
   camera = createCapture(VIDEO);
   camera.size(640, 480);
   camera.hide();
+
+  pixelDensity(1); 
+  //detection téléphone
 
   modeleVisage.detectStart(camera, function(resultats) {
     visages = resultats;
@@ -37,7 +53,45 @@ function setup() {
 
 }
 
+async function detecterTelephones() {
+  try {
+    let resultats = await detecteur.detect(camera.elt);
+    telephones = resultats.filter(r => r.class === "cell phone" && r.score > 0.4);
+  } catch (e) {
+    // la caméra n'est pas encore prête
+  }
+  setTimeout(detecterTelephones, 100); // ~10 détections par seconde
+}
+
+function dessinerOmbres() {
+  let vw = camera.elt.videoWidth || 640;
+  let vh = camera.elt.videoHeight || 480;
+
+  push();
+  noTint();
+  noStroke();
+  rectMode(CORNER);
+  fill(0, 180);                          // noir semi-transparent
+  drawingContext.shadowBlur = 40;        // bords flous = ombre douce
+  drawingContext.shadowColor = "black";
+
+  for (let t of telephones) {
+    let [x, y, w, h] = t.bbox;
+    // effet miroir, comme versCanevas() pour les visages
+    let sx = width - (x + w) * width / vw;
+    let sy = y * height / vh;
+    let sw = w * width / vw;
+    let sh = h * height / vh;
+    rect(sx, sy, sw, sh, 20);
+  }
+  pop();
+}
+  
+
 function draw() {
+
+  //detection téléphone
+  dessinerOmbres();   // l'ombre d'abord…
   dessinerVisage();
 
 }

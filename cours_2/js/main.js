@@ -8,7 +8,7 @@ let visages = [];
 let etape = "debut";
 let pretMilieu = true;
 
-const SEUIL = 150;
+const SEUIL = 200;
 
 
 function preload() {

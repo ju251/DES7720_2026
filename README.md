@@ -2,6 +2,11 @@
 Dépot pour le cours d'atelier de design interactif 1
 
 <<<<<<< HEAD
+
+Projet final se trouve sur le lien suivant:
+https://ju251.github.io/DES7720_2026/cours_2/ 
+
+
 # 21 novembre 2026
 
 =======
@@ -11,7 +16,6 @@ J'ai commencer par changer l'image pour une image plus abstraite parce que perso
 Par hassard, j'ai changer aussi la grandeur de l'image de base, ce qui a fait qu'on voit le curseur et son chemain et je trouvais interessant que l'on découvre l'image par sa copie.
 J'ai changer le carré pour une ellispe et pour une couleur plus oranger et par la suite plus rouge, puisque l'image de base que j'ai utilisé me faisait penser a du feu et je voulais créer deux univers parrallèle mais qui se complete
 J'ai finalement ajouter une fonction mouserelease avec un fond en transparence, qui je crois crée une autre facette d'interaction en voyant tes dernières actions, s'éffacer un peu par un peu.
->>>>>>> 56b24d919d7fe1677f56a688208dc2f33e7f1cdc
 
 # Semaine 2 
 # cours 2
@@ -118,3 +122,27 @@ ce qui en est ressortit c'est que mon seuil pour faire activer la deuxième fase
 Écran installé sur le plafond sur les quais des metros + detection du visage = dessiner avec la tête et tout le corps
 Attention pour ne pas tomber sur les rails du metro!
 
+# Retour en classe
+
+![Note de cours prise en classe](cours_2/assets/images/Note.jpg)
+
+Lors du retour en classe, j'ai réaliser que mon projet necessitait 
+- un but pour faire engager les gens, ou dumoins un esprit de compétition, peut-être avec l'autre coté des rails de métro (une rivalité des directions du metro)
+- Une connection entre les deux côté des rails, une genre de communication
+
+Ce qui m'a fait penser à la dualité entre regarder en haut de soit pour dessiner et regarder en face de soi aussi pour dessiner, deux geste qui permet de ne pas être sur son téléphone - qui est ultimement le but de mon projet.
+Le fait de pouvoir dessiner a la fois en haut de soi et de l'autre coté engage plus la personne, surtout s'il y a quelqu'un qu'elle connait de l'autre côté.
+
+Je voulais aussi instauré la detection du téléphone, pour rendre plus visible les personnes qui sont sur leurs téléphone et qui n'ont pas conscience de leurs entourage.
+
+J'ai donc pensé en premier lieu à un trou noir, quelque chose qui viendrait détruire ou dumoins pertuber la toile de dessin commune. Et donc avec la détection du téléphone une personne proche du mur sur son téléphone crerait derière elle un trou noir et une ombre qui permettrait plus de dessiner. 
+
+Puis j'ai penser a l'éffet de distorsion que j'ai beaucoup utilisé pour créer les visuels pour ce projet et je me suis dit que ce serait interessant, qu'a la place du trou noir, la personne repousserait les dessins et même le fond, comme si elle dgagait une aura. Autour d'elle la distrosion permet de repousser le fond et si quelque dessine proche d'elle, cette distorsion repousse aussi le dessin. 
+Cette interaction ajoute un niveau supplémentaire d'interaction et permet que même si personne lève la tête pour regarder e dessiner, le projet montre quand même pourquoi il a été installer et montre le besoin des personnes de regarder au dela de leurs téléphones.
+
+Pour permettre une communication entre les deux côtés, je me suis dit que ce serait interessant d'éttendre les écrans au murs aussi. Par contre chaque côter ne contrôle pas juste sont côté.
+Les dessins au plafond seront controler par le visage par une personne qui est juste en dessous et pour ce qui est de l'écran au murs, il est controler par les gens qui se trouve de l'autre côté des rails. 
+Ça permet une communications entre les deux côtés et permet aussi, à une personne qui ne fait que levé les yeux de sont téléphones pour peut-être voir combien de temps il reste avant que le metro passe, de changer et de fair un petit dessin de l'autre côté du rail et permettrai peut-être de l'Engager a dessiner un peu plus. Les dessins sur le murs sont aussi dessiner par la detection du visage, pour que ce soit le visage et donc aussi les yeux qui influence le dessin, ce qui oblige l'attention de la personne pour dessiner.
+
+### Context V2
+![Version 2 du context](cours_2/assets/images/Context2.jpg)
